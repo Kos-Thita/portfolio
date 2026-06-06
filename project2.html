@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>PulseBot - Details</title>
+    <link rel="icon" type="image/jpeg" href="titleimage.jpg">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #384850;
+            color: #ffffff;
+            overflow-x: hidden;
+            /* Spotify custom cursor style */
+            cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24' fill='%231ED760'><path d='M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h6V3h-8z'/></svg>") 0 0, auto;
+        }
+
+        .content-line {
+            line-height: 1.4;
+        }
+
+        /* Glassmorphism for Top Bar and Footer */
+        .glass-footer {
+            background-color: rgba(20, 25, 30, 0.85);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-header {
+            background-color: rgba(56, 72, 80, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        /* Hide scrollbars but keep functionality */
+        .scrollbar-none::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scrollbar-none {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col antialiased">
+    <!-- Top Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-header transition-all duration-300">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-white text-xl opacity-60">menu_book</span>
+                <span class="font-black text-sm tracking-wider uppercase opacity-80">PulseBot Overview</span>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="https://github.com/Kaustav-ai/MIT_PS2"
+                    target="_blank"
+                    class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#1ED760] text-black font-bold text-xs hover:scale-105 transition-all duration-200 shadow-md"
+                    title="GitHub Repository">
+                    <span class="material-symbols-outlined text-sm font-bold">code</span>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://mit-ps-2.vercel.app/"
+                    target="_blank"
+                    class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/10 text-white font-bold text-xs hover:scale-105 transition-all duration-200 border border-white/10"
+                    title="Live Website">
+                    <span class="material-symbols-outlined text-sm font-bold">open_in_new</span>
+                    <span>Live Demo</span>
+                </a>
+                <a href="index.html"
+                    class="w-10 h-10 rounded-full bg-[#00000040] hover:bg-[#00000080] flex items-center justify-center text-white hover:scale-105 transition-transform duration-200 border border-white/5">
+                    <span class="material-symbols-outlined text-lg">close</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content (Project Info) -->
+    <main class="flex-grow w-full max-w-3xl mx-auto px-6 pt-32 pb-32">
+        <div class="space-y-10 select-none md:space-y-12">
+            <!-- Project Headline / Title -->
+            <div
+                class="content-line text-3xl md:text-5xl font-black tracking-tight text-white mb-8 border-b border-white/10 pb-6">
+                PULSEBOT: INTELLIGENT HEALTHCARE ASSISTANT
+            </div>
+
+            <!-- Section: Introduction & Motivation -->
+            <div class="space-y-4">
+                <h2 class="content-line text-lg md:text-xl font-black text-[#1ED760] tracking-wider uppercase">
+                    Introduction & Motivation
+                </h2>
+                <div class="space-y-4">
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Bridging the Accessibility Gap:</strong> In developing countries like India, the high
+                        patient-to-doctor ratio leaves millions without immediate access to primary medical
+                        consultations. PulseBot is designed as an accessible, multi-lingual chatbot to provide instant
+                        symptom triage, medical guidance, and routing for patients in remote or low-bandwidth
+                        environments (both via a web interface and WhatsApp).
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Bridging AI Utility and Regulatory Compliance:</strong> Building a compliant AI
+                        healthcare tool is highly complex under guidelines like India's Telemedicine Practice Guidelines
+                        2020 and the Digital Personal Data Protection (DPDP) Act 2023. The system is motivated by
+                        establishing a strict boundary: using LLMs strictly for symptom assessment and general home
+                        remedies while seamlessly escalating patients to human doctors for prescriptions and actual
+                        diagnosis.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Optimizing Emergency Response:</strong> Panic and lack of spatial awareness during acute
+                        crises cost lives. PulseBot was created to immediately intercept emergency keywords (e.g., chest
+                        pain, breathing difficulties), prompt the user with vital first-aid actions, direct them to
+                        emergency services (108/112 in India), and find the nearest hospital to streamline critical-care
+                        patient intake.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Empty lines or musical notes to replicate Spotify style -->
+
+
+            <!-- Section: Technical Stack & Architecture -->
+            <div class="space-y-4">
+                <h2 class="content-line text-lg md:text-xl font-black text-[#1ED760] tracking-wider uppercase">
+                    Technical Stack & Architecture
+                </h2>
+                <div class="space-y-4">
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Distributed Full-Stack Infrastructure:</strong> The application is separated into a
+                        decoupled client-server architecture. The frontend is a React SPA powered by Vite and styled
+                        with Tailwind CSS (hosted on Vercel), while the backend is an asynchronous FastAPI application
+                        (hosted on Render). This setup allows the frontend to stay highly responsive and keeps
+                        server-side tasks—such as webhook processing and LLM orchestrations—fully secured.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Orchestrated RAG & LLM Pipeline:</strong> At the core of the backend is the Groq API
+                        running the Llama-3.3-70b-versatile model. Retrieval-Augmented Generation (RAG) is implemented
+                        by injecting a localized healthcare/compliance protocol text file (knowledge_base.txt) directly
+                        into the LLM system prompt, ensuring the model's responses remain conversational,
+                        non-prescriptive, and aligned with telemedicine guidelines.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Serverless Backend-as-a-Service (BaaS):</strong> Supabase (PostgreSQL) is utilized to
+                        manage relational data, user profiles (Patients and Doctors), and live consultation request
+                        queues. Real-time subscriptions and storage buckets allow doctors to receive consult requests
+                        immediately, spin up encrypted WebRTC video rooms powered by Jitsi Meet, and directly upload
+                        digital prescription notes or images to the patient’s file.
+                    </p>
+                </div>
+            </div>
+
+
+
+            <!-- Section: Key Features & Design Choices -->
+            <div class="space-y-4">
+                <h2 class="content-line text-lg md:text-xl font-black text-[#1ED760] tracking-wider uppercase">
+                    Key Features & Design Choices
+                </h2>
+                <div class="space-y-4">
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Multilingual Voice-to-Voice Assistance:</strong> PulseBot features voice synthesis and
+                        recognition capabilities to increase accessibility for users who might struggle with
+                        reading/writing. It integrates Web Speech APIs (SpeechRecognition for voice inputs and
+                        SpeechSynthesis for text-to-speech outputs) and automatically localizes its responses into the
+                        detected language, supporting English, Hindi, and Marathi.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Dijkstra-Based Offline Indoor Navigation:</strong> Since GPS signals frequently drop
+                        inside thick concrete hospital walls, the app features a custom offline indoor navigation
+                        dashboard. Using a pre-defined layout graph, it computes the shortest path (via Dijkstra's
+                        algorithm) between nodes (e.g., Reception -> ICU -> Pharmacy) and translates it into spoken,
+                        turn-by-turn routing instructions.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Multi-Channel Availability via WhatsApp:</strong> To reach users without access to
+                        high-speed web apps, the backend exposes a Twilio Webhook route (/api/whatsapp/webhook). This
+                        enables patients to describe symptoms and receive automated triaging directly inside WhatsApp,
+                        reducing friction and bandwidth requirements.
+                    </p>
+                </div>
+            </div>
+
+
+
+            <!-- Section: Challenges & Solutions -->
+            <div class="space-y-4">
+                <h2 class="content-line text-lg md:text-xl font-black text-[#1ED760] tracking-wider uppercase">
+                    Challenges & Solutions
+                </h2>
+                <div class="space-y-4">
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Challenge: Avoiding Unlawful Medical Prescriptions & Diagnoses</strong><br>
+                        <strong>Solution:</strong> Injected strict clinical guardrails and emergency parameters in both
+                        backend prompts and frontend UI alerts. If the user mentions warning keywords, the UI displays
+                        emergency buttons linking to medical hotlines (112) and triggers a sequential Overpass API
+                        search for nearby hospitals, while the LLM is restricted to recommending general wellness
+                        practices (like rest or hydration) rather than allopathic drugs.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Challenge: Inconsistent Browser Voice Engines for Local Indian Languages</strong><br>
+                        <strong>Solution:</strong> Standard browsers lack native text-to-speech synthesis packages for
+                        languages like Marathi, causing transcription readings to fail. This was resolved by
+                        implementing a Devanagari character detector that maps Marathi text onto Hindi synthesis engines
+                        (hi-IN), which phonetically reads Marathi Devanagari text with excellent accuracy.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Challenge: Network Failure/Rate-Limits during Hospital Lookups</strong><br>
+                        <strong>Solution:</strong> The OpenStreetMap (OSM) Overpass API often rate-limits requests
+                        during peak hours. The solution implements a query redundancy wrapper that cycles through an
+                        array of three distinct mirrors (overpass-api.de, lz4.overpass-api.de, and
+                        overpass.kumi.systems) sequentially until a coordinate-based nearby hospital list is
+                        successfully retrieved.
+                    </p>
+                </div>
+            </div>
+
+
+
+            <!-- Section: Future Directions -->
+            <div class="space-y-4">
+                <h2 class="content-line text-lg md:text-xl font-black text-[#1ED760] tracking-wider uppercase">
+                    Future Directions
+                </h2>
+                <div class="space-y-4">
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Interoperable EHR integration (HL7/FHIR):</strong> Migrating the patient profile schemas
+                        and doctor-written clinical notes to fully compliant HL7/FHIR message standards, allowing
+                        seamless data transfers to existing hospital management systems and public digital health
+                        registries (like ABHA in India).
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Vector Database RAG Scaling:</strong> Upgrading the simple file-based RAG architecture
+                        to a vector database (e.g., pgvector on Supabase) to query thousands of disease protocols, local
+                        drug formularies, and clinical knowledge bases dynamically.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Offline Synchronization Support:</strong> Integrating progressive web app (PWA) service
+                        workers to cache hospital graphs and the offline navigation module locally on the user's device,
+                        ensuring continuous turn-by-turn indoor routing even if internet access is lost entirely.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Section: Project Links -->
+            <div class="pt-6 border-t border-white/10 flex flex-wrap gap-4">
+                <a href="https://github.com/Kaustav-ai/MIT_PS2"
+                    class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#1ED760] text-black font-extrabold text-sm hover:scale-105 transition-all duration-200 shadow-lg shadow-[#1ED760]/20"
+                    target="_blank">
+                    <span class="material-symbols-outlined text-lg font-bold">code</span>
+                    GitHub Repo
+                </a>
+                <a href="https://mit-ps-2.vercel.app/"
+                    class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white/10 text-white font-extrabold text-sm hover:scale-105 transition-all duration-200 border border-white/10"
+                    target="_blank">
+                    <span class="material-symbols-outlined text-lg font-bold">open_in_new</span>
+                    Live Website
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bottom Player Footer (Progress bar tracks scroll percentage & Seq Navigation) -->
+    <footer class="fixed bottom-0 left-0 right-0 z-50 glass-footer py-3 px-6">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <!-- Left: Project Info & Image -->
+            <div class="flex items-center gap-3 w-full md:w-auto">
+                <div
+                    class="w-10 h-10 rounded-md bg-[#282828] flex-shrink-0 flex items-center justify-center overflow-hidden border border-white/10 relative shadow-md">
+                    <img id="projectArtImg" class="w-full h-full object-cover hidden" src="proj2.jpg" alt="Project Art"
+                        onload="this.classList.remove('hidden'); document.getElementById('projectArtIcon').classList.add('hidden');"
+                        onerror="this.classList.add('hidden'); document.getElementById('projectArtIcon').classList.remove('hidden');">
+                    <span class="material-symbols-outlined text-white/60 text-xl" id="projectArtIcon">folder</span>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-bold text-sm text-white">PulseBot: Intelligent Healthcare Assistant</span>
+                    <span class="text-[10px] text-white/60">PulseBot</span>
+                </div>
+            </div>
+
+            <!-- Right: Progress Bar & Seq Navigation Controls -->
+            <div class="flex items-center gap-4 w-full max-w-xl md:flex-grow">
+                <!-- Previous Button -->
+                <a href="project1.html" id="prevProjectBtn" title="Previous Project"
+                    class="text-white/60 hover:text-white hover:scale-110 transition-all duration-150 flex items-center justify-center flex-shrink-0">
+                    <span class="material-symbols-outlined text-2xl">skip_previous</span>
+                </a>
+
+                <span id="currentTime" class="text-xs text-white/60 font-mono select-none flex-shrink-0">0:00</span>
+
+                <div class="flex-grow h-1 bg-white/20 rounded-full overflow-hidden relative cursor-pointer group">
+                    <div id="scrollProgress"
+                        class="absolute left-0 top-0 h-full bg-white rounded-full w-0 group-hover:bg-[#1ED760] transition-colors duration-150">
+                    </div>
+                </div>
+
+                <span id="totalTime" class="text-xs text-white/60 font-mono select-none flex-shrink-0">4:12</span>
+
+                <!-- Next Button -->
+                <a href="index.html" id="nextProjectBtn" title="Back to Portfolio Home"
+                    class="text-white/60 hover:text-white hover:scale-110 transition-all duration-150 flex items-center justify-center flex-shrink-0">
+                    <span class="material-symbols-outlined text-2xl">skip_next</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const scrollProgress = document.getElementById('scrollProgress');
+        const currentTime = document.getElementById('currentTime');
+        const totalSeconds = 252; // 4 minutes and 12 seconds
+
+        // Update progress bar and times based on scroll position
+        function updateScrollProgress() {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+
+            // Calculate scroll percentage
+            const scrollPct = docHeight > 0 ? scrollTop / docHeight : 0;
+
+            // Update progress bar width
+            scrollProgress.style.width = (scrollPct * 100) + '%';
+
+            // Update current timer display
+            const currentSecs = Math.round(scrollPct * totalSeconds);
+            const minutes = Math.floor(currentSecs / 60);
+            const seconds = currentSecs % 60;
+            const secondsFormatted = seconds < 10 ? '0' + seconds : seconds;
+            currentTime.textContent = `${minutes}:${secondsFormatted}`;
+        }
+
+        // Attach listeners
+        window.addEventListener('scroll', updateScrollProgress);
+        window.addEventListener('resize', updateScrollProgress);
+
+        // Initial call to populate state
+        updateScrollProgress();
+    </script>
+</body>
+
+</html>

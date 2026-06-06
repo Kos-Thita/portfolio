@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Raw material management system for Chitale Bandhu</title>
+    <link rel="icon" type="image/jpeg" href="titleimage.jpg">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #503850;
+            color: #ffffff;
+            overflow-x: hidden;
+            /* Spotify custom cursor style */
+            cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24' fill='%231ED760'><path d='M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h6V3h-8z'/></svg>") 0 0, auto;
+        }
+
+        .content-line {
+            line-height: 1.4;
+        }
+
+        /* Glassmorphism for Top Bar and Footer */
+        .glass-footer {
+            background-color: rgba(30, 20, 30, 0.85);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .glass-header {
+            background-color: rgba(80, 56, 80, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        /* Hide scrollbars but keep functionality */
+        .scrollbar-none::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scrollbar-none {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="min-h-screen flex flex-col antialiased">
+    <!-- Top Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-header transition-all duration-300">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-white text-xl opacity-60">menu_book</span>
+                <span class="font-black text-sm tracking-wider uppercase opacity-80">Raw material management system for
+                    Chitale Bandhu</span>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="https://www.figma.com/design/Qf1KEA1WhjY20Qotu9W2Cx/Chitale-Ui?node-id=0-1&t=x67xghf0g8VAeB96-1"
+                    target="_blank"
+                    class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#1ED760] text-black font-bold text-xs hover:scale-105 transition-all duration-200 shadow-md"
+                    title="Open Figma Prototype">
+                    <span class="material-symbols-outlined text-sm font-bold">open_in_new</span>
+                    <span>Figma</span>
+                </a>
+                <a href="index.html"
+                    class="w-10 h-10 rounded-full bg-[#00000040] hover:bg-[#00000080] flex items-center justify-center text-white hover:scale-105 transition-transform duration-200 border border-white/5">
+                    <span class="material-symbols-outlined text-lg">close</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content (Project Info) -->
+    <main class="flex-grow w-full max-w-3xl mx-auto px-6 pt-32 pb-32">
+        <div class="space-y-10 select-none md:space-y-12">
+            <!-- Project Headline / Title -->
+            <div
+                class="content-line text-3xl md:text-5xl font-black tracking-tight text-white mb-8 border-b border-white/10 pb-6">
+                PROJECT_01: Raw material management system for Chitale Bandhu
+            </div>
+
+            <!-- Section: Introduction & Motivation -->
+            <div class="space-y-4">
+                <h2 class="content-line text-lg md:text-xl font-black text-[#1ED760] tracking-wider uppercase">
+                    Introduction & Motivation
+                </h2>
+                <div class="space-y-4">
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        Architected "Pravaha IMS," a comprehensive mobile-first system designed to completely digitize
+                        manual
+                        raw material and semi-finished goods (SFG) workflows on an active factory floor.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        Driven by the critical business need to eliminate inventory bottlenecks, optimize warehouse
+                        storage, and
+                        enforce strict, end-to-end FSSAI traceability compliance across the manufacturing lifecycle.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Empty lines or musical notes to replicate Spotify style -->
+
+
+            <!-- Section: Technical Stack & Architecture -->
+            <div class="space-y-4">
+                <h2 class="content-line text-lg md:text-xl font-black text-[#1ED760] tracking-wider uppercase">
+                    Technical Stack & Architecture
+                </h2>
+                <div class="space-y-4">
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Frontend Interface:</strong> Engineered a touch-optimized Android mobile application
+                        tailored for high-speed operation on ruggedized factory floor tablets.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Backend & Data Layer:</strong> Developed robust middleware using Node.js and Express,
+                        integrated with a cloud-hosted MongoDB database to flexibly manage dynamic batch details and
+                        complex storage states.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>System Architecture:</strong> Implemented a centralized API architecture utilizing
+                        persistent connections (WebSockets) to guarantee sub-2-second, real-time inventory
+                        synchronization across all departmental dashboards.
+                    </p>
+                </div>
+            </div>
+
+
+
+            <!-- Section: Key Features & Design Choices -->
+            <div class="space-y-4">
+                <h2 class="content-line text-lg md:text-xl font-black text-[#1ED760] tracking-wider uppercase">
+                    Key Features & Design Choices
+                </h2>
+                <div class="space-y-4">
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Role-Based Dynamic Routing:</strong> Built an intelligent authentication gateway that
+                        automatically detects user clearance levels and routes Admins, BI Executives, and Supervisors
+                        directly to their distinct operational modules.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Algorithmic Inventory Control:</strong> Designed an automated First-Expiry, First-Out
+                        (FEFO) material allocation engine, featuring mandatory systemic managerial overrides to prevent
+                        material spoilage and ensure accountability.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Visual Storage Mapping:</strong> Created an interactive, 24-compartment drill-down UI
+                        that maps physical warehouse shelves to digital capacity, drastically reducing the time required
+                        for staff to locate specific pallets.
+                    </p>
+                </div>
+            </div>
+
+
+
+            <!-- Section: Challenges & Solutions -->
+            <div class="space-y-4">
+                <h2 class="content-line text-lg md:text-xl font-black text-[#1ED760] tracking-wider uppercase">
+                    Challenges & Solutions
+                </h2>
+                <div class="space-y-4">
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Concurrency Conflicts ("Ghost Stock"):</strong> Addressed a critical data integrity risk
+                        where simultaneous material requests caused negative physical inventory by engineering strict
+                        pessimistic database transaction locks.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Factory Floor Realities:</strong> Overcame intermittent network zones and varying user
+                        tech-literacy by designing an offline-capable architecture paired with a heavily color-coded,
+                        distraction-free UI to bypass language barriers.
+                    </p>
+                </div>
+            </div>
+
+
+
+            <!-- Section: UI/UX & Prototyping -->
+            <div class="space-y-4">
+                <h2 class="content-line text-lg md:text-xl font-black text-[#1ED760] tracking-wider uppercase">
+                    UI/UX & Prototyping (My Contribution)
+                </h2>
+                <div class="space-y-4">
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Mobile-First Interface Design:</strong> Spearheaded the end-to-end interface design
+                        using Figma, prioritizing a clean, distraction-free, and highly intuitive mobile layout tailored
+                        for rapid use by factory staff.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Role-Specific Wireframing:</strong> Prototyped distinct visual environments for every
+                        organizational tier, ensuring that UI elements perfectly matched the operational scope of
+                        Admins, QC Managers, and Floor Supervisors.
+                    </p>
+                    <p class="content-line text-base md:text-lg font-medium text-white/80 leading-relaxed">
+                        <strong>Standardized Design System:</strong> Developed a comprehensive, reusable component
+                        library within Figma—including minimalist typography, custom iconography, and prominent
+                        color-coded status indicators—to maintain seamless visual consistency across all application
+                        screens and reduce user cognitive load.
+                    </p>
+                </div>
+            </div>
+
+
+
+            <!-- Section: Project Links -->
+            <div class="pt-6 border-t border-white/10 flex flex-wrap gap-4">
+                <a href="https://www.figma.com/design/Qf1KEA1WhjY20Qotu9W2Cx/Chitale-Ui?node-id=0-1&t=x67xghf0g8VAeB96-1"
+                    class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#1ED760] text-black font-extrabold text-sm hover:scale-105 transition-all duration-200 shadow-lg shadow-[#1ED760]/20"
+                    target="_blank">
+                    <span class="material-symbols-outlined text-lg font-bold">open_in_new</span>
+                    Figma
+                </a>
+                <div class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white/5 text-white/40 border border-white/10 font-extrabold text-sm select-none cursor-not-allowed"
+                    title="Case study coming soon">
+                    <span class="material-symbols-outlined text-lg">lock</span>
+                    Case Study (Coming Soon)
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bottom Player Footer (Progress bar tracks scroll percentage & Seq Navigation) -->
+    <footer class="fixed bottom-0 left-0 right-0 z-50 glass-footer py-3 px-6">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <!-- Left: Project Info & Image -->
+            <div class="flex items-center gap-3 w-full md:w-auto">
+                <div
+                    class="w-10 h-10 rounded-md bg-[#282828] flex-shrink-0 flex items-center justify-center overflow-hidden border border-white/10 relative shadow-md">
+                    <img id="projectArtImg" class="w-full h-full object-cover hidden" src="proj1.jpg" alt="Project Art"
+                        onload="this.classList.remove('hidden'); document.getElementById('projectArtIcon').classList.add('hidden');"
+                        onerror="this.classList.add('hidden'); document.getElementById('projectArtIcon').classList.remove('hidden');">
+                    <span class="material-symbols-outlined text-white/60 text-xl" id="projectArtIcon">folder</span>
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-bold text-sm text-white">Raw material management system for Chitale Bandhu</span>
+                    <span class="text-[10px] text-white/60">Chitale Bandhu</span>
+                </div>
+            </div>
+
+            <!-- Right: Progress Bar & Seq Navigation Controls -->
+            <div class="flex items-center gap-4 w-full max-w-xl md:flex-grow">
+                <!-- Previous Button -->
+                <a href="index.html" id="prevProjectBtn" title="Back to Portfolio Home"
+                    class="text-white/60 hover:text-white hover:scale-110 transition-all duration-150 flex items-center justify-center flex-shrink-0">
+                    <span class="material-symbols-outlined text-2xl">skip_previous</span>
+                </a>
+
+                <span id="currentTime" class="text-xs text-white/60 font-mono select-none flex-shrink-0">0:00</span>
+
+                <div class="flex-grow h-1 bg-white/20 rounded-full overflow-hidden relative cursor-pointer group">
+                    <div id="scrollProgress"
+                        class="absolute left-0 top-0 h-full bg-white rounded-full w-0 group-hover:bg-[#1ED760] transition-colors duration-150">
+                    </div>
+                </div>
+
+                <span id="totalTime" class="text-xs text-white/60 font-mono select-none flex-shrink-0">4:12</span>
+
+                <!-- Next Button -->
+                <a href="project2.html" id="nextProjectBtn" title="Next Project"
+                    class="text-white/60 hover:text-white hover:scale-110 transition-all duration-150 flex items-center justify-center flex-shrink-0">
+                    <span class="material-symbols-outlined text-2xl">skip_next</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const scrollProgress = document.getElementById('scrollProgress');
+        const currentTime = document.getElementById('currentTime');
+        const totalSeconds = 252; // 4 minutes and 12 seconds
+
+        // Update progress bar and times based on scroll position
+        function updateScrollProgress() {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+
+            // Calculate scroll percentage
+            const scrollPct = docHeight > 0 ? scrollTop / docHeight : 0;
+
+            // Update progress bar width
+            scrollProgress.style.width = (scrollPct * 100) + '%';
+
+            // Update current timer display
+            const currentSecs = Math.round(scrollPct * totalSeconds);
+            const minutes = Math.floor(currentSecs / 60);
+            const seconds = currentSecs % 60;
+            const secondsFormatted = seconds < 10 ? '0' + seconds : seconds;
+            currentTime.textContent = `${minutes}:${secondsFormatted}`;
+        }
+
+        // Attach listeners
+        window.addEventListener('scroll', updateScrollProgress);
+        window.addEventListener('resize', updateScrollProgress);
+
+        // Initial call to populate state
+        updateScrollProgress();
+    </script>
+</body>
+
+</html>
